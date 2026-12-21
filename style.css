@@ -29,3 +29,6 @@ nav a.on{background:var(--y);color:#000}
 nav a:hover:not(.on){background:#1a1a1a}
 .foot{opacity:.6;font-size:13px;margin:0}
 .foot a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+
+.store{display:block;margin:12px 0;padding:16px 8px;background:#fff;color:#000;font-weight:700;font-size:15px;letter-spacing:.04em;text-decoration:none;border:1px solid var(--y)}
+.store:hover{background:var(--y)}
