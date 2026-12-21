@@ -30,5 +30,15 @@ nav a:hover:not(.on){background:#1a1a1a}
 .foot{opacity:.6;font-size:13px;margin:0}
 .foot a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 
-.store{display:block;margin:12px 0;padding:16px 8px;background:#fff;color:#000;font-weight:700;font-size:15px;letter-spacing:.04em;text-decoration:none;border:1px solid var(--y)}
-.store:hover{background:var(--y)}
+/* Home: yellow poster */
+body.home{background:var(--y);color:#000}
+body.home main{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding-top:32px;padding-bottom:32px}
+body.home .tag{font-weight:700;font-size:12px;letter-spacing:.06em;margin:0 0 28px}
+body.home h1{color:#000;font-size:clamp(52px,17vw,92px);line-height:.98;letter-spacing:-.01em;margin:0 0 26px}
+body.home .lead{margin:0 auto 30px;max-width:380px}
+.store{display:block;margin:0 auto;max-width:400px;padding:18px 10px;background:#000;color:var(--y);font-weight:700;font-size:14px;letter-spacing:.04em;text-decoration:none}
+.store:hover{background:#222}
+body.home .small{font-size:12px;margin:14px 0 0}
+body.home .links{display:flex;justify-content:center;gap:22px;margin:44px 0 14px;font-weight:700;font-size:12px;letter-spacing:.06em}
+body.home .links a{color:#000;text-decoration:underline;text-underline-offset:4px}
+body.home .foot{opacity:1;font-size:12px}
