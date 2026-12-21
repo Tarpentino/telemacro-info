@@ -37,8 +37,34 @@ body.home .tag{font-weight:700;font-size:12px;letter-spacing:.06em;margin:0 0 cl
 body.home h1{color:#000;font-size:clamp(36px,min(17vw,10.5vh),92px);line-height:.98;letter-spacing:-.01em;margin:0 0 clamp(14px,3vh,26px)}
 body.home .lead{margin:0 auto clamp(14px,3.5vh,30px);max-width:380px}
 .store{display:block;margin:0 auto;max-width:400px;padding:18px 10px;background:#000;color:var(--y);font-weight:700;font-size:14px;letter-spacing:.04em;text-decoration:none}
-.store:hover{background:#222}
+.store{transition:transform .12s,box-shadow .12s,background .12s,color .12s}
+.store:hover{background:#fff;color:#000;transform:translate(-3px,-3px);box-shadow:6px 6px 0 #000}
+.store:active{transform:none;box-shadow:none}
 body.home .small{font-size:12px;margin:14px 0 0}
 body.home .links{display:flex;justify-content:center;gap:22px;margin:clamp(18px,5vh,44px) 0 clamp(6px,1.5vh,14px);font-weight:700;font-size:12px;letter-spacing:.06em}
-body.home .links a{color:#000;text-decoration:underline;text-underline-offset:4px}
+body.home .links a{color:#000;text-decoration:underline;text-underline-offset:4px;padding:4px 8px;margin:0;border:0;font-size:12px}
+body.home .links a:hover{background:#000;color:var(--y);text-decoration:none}
 body.home .foot{opacity:1;font-size:12px}
+body.home .foot a{color:inherit;text-decoration:none}
+body.home .foot a:hover{text-decoration:underline;text-underline-offset:3px}
+
+/* Support and privacy: yellow, rows split by black lines */
+body.page{background:var(--y);color:#000;text-align:left}
+body.page main{max-width:640px;padding:20px 20px 56px}
+body.page .top{display:flex;justify-content:space-between;align-items:center;font-weight:700;font-size:12px;letter-spacing:.06em;margin:0 0 clamp(28px,7vh,64px)}
+body.page .top a{color:#000;text-decoration:none;padding:4px 8px;margin:0 -8px}
+body.page .top span a{margin:0 0 0 14px}
+body.page .top a:hover{background:#000;color:var(--y)}
+body.page .top a.cur{text-decoration:underline;text-underline-offset:4px}
+body.page .top a.cur:hover{text-decoration:none}
+body.page h1{color:#000;font-size:clamp(40px,13vw,64px);line-height:1;letter-spacing:-.01em;margin:0 0 12px}
+body.page .lead{margin:0 0 clamp(20px,4vh,36px)}
+body.page .row{border-top:2px solid #000;padding:16px 0 18px}
+body.page .row:last-of-type{border-bottom:2px solid #000}
+body.page .row h2{font-size:14px;font-weight:700;letter-spacing:.04em;margin:0 0 6px}
+body.page .row p{margin:0}
+body.page .row a{color:#000;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+body.page .row a:hover{background:#000;color:var(--y);text-decoration:none}
+body.page .foot{opacity:1;font-size:12px;margin:28px 0 0;text-align:center}
+body.page .foot a{color:inherit;text-decoration:none}
+body.page .foot a:hover{text-decoration:underline;text-underline-offset:3px}
