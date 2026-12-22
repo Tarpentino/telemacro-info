@@ -22,11 +22,6 @@ h1{color:var(--y);font-weight:700;font-size:28px;line-height:1.25;margin:0 0 10p
 .box a{color:#000;font-weight:700;text-decoration:underline;text-underline-offset:3px}
 
 /* One link row at the bottom, as wide as the boxes. Every button has its own full border (like the app's option buttons). */
-nav{display:grid;grid-template-columns:repeat(3,1fr);width:100%;margin:34px 0 18px}
-nav a{display:block;padding:12px 8px;color:#fff;text-decoration:none;font-weight:700;font-size:14px;letter-spacing:.04em;border:1px solid var(--y);margin-left:-1px}
-nav a:first-child{margin-left:0}
-nav a.on{background:var(--y);color:#000}
-nav a:hover:not(.on){background:#1a1a1a}
 
 /* Home: yellow poster */
 body.home{background:var(--y);color:#000}
@@ -67,17 +62,16 @@ body.page .row a{padding:2px 6px;margin:0 -6px}
 body.page .top span.cur{display:inline-block;padding:4px 8px;margin:0 0 0 14px;cursor:default}
 body.page .top span span.cur{margin-left:14px}
 
-/* Blueprint header and footer, same on every page */
+/* Header and footer: same width as the text column, no lines */
 body.home{display:flex;flex-direction:column;min-height:100vh;min-height:100svh}
 body.home main{flex:1;min-height:0}
-body.page main{padding-top:clamp(28px,7vh,64px)}
-.bar{display:flex;align-items:stretch;justify-content:space-between;border-bottom:2px solid #000;font-weight:700;font-size:12px;letter-spacing:.06em;line-height:1.2;text-align:left}
-.bar a,.bar span{display:block;padding:15px 16px;color:#000;text-decoration:none}
-.bar .brand{padding-left:20px;font-size:13px}
-.bar nav{display:flex}
-.bar nav a,.bar nav span{border-left:1px solid #000}
+body.page main{padding-top:clamp(20px,5vh,48px)}
+.bar{display:flex;align-items:center;justify-content:space-between;max-width:640px;margin:0 auto;padding:16px 20px;font-weight:700;font-size:12px;letter-spacing:.06em;line-height:1.2;text-align:left}
+.bar a,.bar span{display:inline-block;padding:6px 8px;color:#000;text-decoration:none;border:0}
+.bar .brand{margin-left:-8px}
+.bar nav{display:flex;gap:2px;margin:0 -8px 0 0;width:auto}
 .bar a:hover{background:#000;color:var(--y)}
 .bar span{cursor:default}
-.bar.foot{border-bottom:0;border-top:2px solid #000;justify-content:center;align-items:center;opacity:1;margin:0;padding:0}
-.bar.foot a{display:inline-block;padding:15px 8px}
-@media (max-width:480px){.bar{font-size:10px;letter-spacing:.03em}.bar a,.bar span{padding:14px 9px}.bar .brand{padding-left:14px;font-size:11px}.bar.foot{font-size:11px}}
+.bar.foot{justify-content:center;margin-top:0;padding-top:12px;padding-bottom:20px;width:100%}
+.bar.foot a{padding:6px 6px}
+@media (max-width:480px){.bar{font-size:10px;letter-spacing:.02em}.bar a,.bar span{padding:6px 5px}.bar .brand{margin-left:-5px}.bar nav{margin-right:-5px;gap:0}.bar.foot{font-size:11px}}
