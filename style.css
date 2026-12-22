@@ -82,8 +82,12 @@ body.page main{padding-top:clamp(20px,5vh,48px)}
 body.home main{max-width:640px;width:100%}
 body.home .flywrap{position:relative;display:block;width:fit-content;height:clamp(120px,30vh,240px);margin:0 auto clamp(28px,7vh,64px)}
 body.home .fly{display:block;width:auto;height:100%}
-/* Wink: a yellow lid with a closed-eye line over the right eye, 2 s after load, then every 5 s */
-body.home .lid{position:absolute;left:57.1%;top:29.8%;width:39.3%;aspect-ratio:1;border-radius:50%;background:var(--y);opacity:0;transform:scaleY(.1);transform-origin:50% 0;animation:wink 5s ease-in-out 2s infinite}
-body.home .lid::after{content:"";position:absolute;left:19%;right:19%;top:46%;height:7.5%;background:#000;border-radius:99px}
-@keyframes wink{0%{opacity:0;transform:scaleY(.1)}3%{opacity:1;transform:scaleY(1)}8%{opacity:1;transform:scaleY(1)}11%{opacity:0;transform:scaleY(.1)}100%{opacity:0;transform:scaleY(.1)}}
-@media (prefers-reduced-motion:reduce){body.home .lid{animation:none}}
+/* Blink: two yellow lids, one from above and one from below, meet in the middle of the LEFT eye, 2 s after load, then every 5 s */
+body.home .lid{position:absolute;left:3.4%;top:29.8%;width:39.3%;aspect-ratio:1;border-radius:50%;overflow:hidden}
+body.home .lid i{position:absolute;left:0;right:0;height:50%;background:var(--y);animation:5s ease-in-out 2s infinite}
+body.home .lid .lt{top:0;transform-origin:50% 0;transform:scaleY(0);animation-name:lidtop}
+body.home .lid .lb{bottom:0;transform-origin:50% 100%;transform:scaleY(0);animation-name:lidbot}
+body.home .lid .lt::after{content:"";position:absolute;left:19%;right:19%;bottom:0;height:15%;background:#000;border-radius:99px}
+@keyframes lidtop{0%{transform:scaleY(0)}5%{transform:scaleY(1)}9%{transform:scaleY(1)}14%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+@keyframes lidbot{0%{transform:scaleY(0)}5%{transform:scaleY(1)}9%{transform:scaleY(1)}14%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+@media (prefers-reduced-motion:reduce){body.home .lid i{animation:none}}
