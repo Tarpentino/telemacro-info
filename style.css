@@ -33,7 +33,7 @@ body.home .lead{margin:0 auto clamp(14px,3.5vh,30px);max-width:380px}
 .store{transition:transform .12s,box-shadow .12s,background .12s,color .12s}
 .store:hover{background:#fff;color:#000;transform:translate(-3px,-3px);box-shadow:6px 6px 0 #000}
 .store:active{transform:none;box-shadow:none}
-body.home .small{font-size:12px;margin:14px 0 0}
+body.home .small{font-size:12px;margin:clamp(14px,3.5vh,30px) 0 0}
 body.home .links{display:flex;justify-content:center;gap:22px;margin:clamp(18px,5vh,44px) 0 clamp(6px,1.5vh,14px);font-weight:700;font-size:12px;letter-spacing:.06em}
 body.home .links a{color:#000;text-decoration:underline;text-underline-offset:4px;padding:4px 8px;margin:0;border:0;font-size:12px}
 body.home .links a:hover{background:#000;color:var(--y);text-decoration:none}
@@ -66,7 +66,7 @@ body.page .top span span.cur{margin-left:14px}
 body.home{display:flex;flex-direction:column;min-height:100vh;min-height:100svh}
 body.home main{flex:1;min-height:0}
 body.page main{padding-top:clamp(20px,5vh,48px)}
-.bar{display:flex;align-items:center;justify-content:space-between;max-width:640px;margin:0 auto;padding:16px 20px;font-weight:700;font-size:12px;letter-spacing:.06em;line-height:1.2;text-align:left}
+.bar{display:flex;align-items:center;justify-content:space-between;width:100%;max-width:640px;margin:0 auto;padding:16px 20px;font-weight:700;font-size:12px;letter-spacing:.06em;line-height:1.2;text-align:left}
 .bar a,.bar span{display:inline-block;padding:6px 8px;color:#000;text-decoration:none;border:0}
 .bar .brand{margin-left:-8px}
 .bar nav{display:flex;gap:2px;margin:0 -8px 0 0;width:auto}
