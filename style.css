@@ -80,4 +80,4 @@ body.page main{padding-top:clamp(20px,5vh,48px)}
 
 /* Home: fly head + two-line headline */
 body.home main{max-width:640px;width:100%}
-body.home .fly{display:block;width:auto;height:clamp(120px,30vh,240px);margin:0 auto clamp(12px,3vh,26px)}
+body.home .fly{display:block;width:auto;height:clamp(120px,30vh,240px);margin:0 auto clamp(28px,7vh,64px)}
